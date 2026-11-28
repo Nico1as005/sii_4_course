@@ -1,0 +1,3 @@
+experiment,model,epochs,accuracy,balanced_acc,precision,recall,f1,roc_auc
+baseline,resnet,35,0.9071,0.896,0.8938,0.896,0.8942,0.995
+augmentation,resnet,19,0.4132,0.4734,0.5769,0.4734,0.4195,0.9079
